@@ -13,7 +13,7 @@ I had a couple questions going into this.
 - Is the text enlargement feature nice, and if it is, would you still like the text to be bigger? She did say that she liked the text enlargement. It made it easier for her to see what specifically she was selecting. 
 
 ### How did we conduct this test?
-On our laptops, we had to install the driver software for her Wacom Intuos tablet to make it work. This didn't take long and it seemed to work first try! Which was nice.
+On our laptops, we had to install the driver software for her Wacom Intuos tablet to make it work. This didn't take long and it seemed to work first try! Which was nice. She did not bring her own laptop so we opened our sites on a localhost/our own deployment.
 
 ## The results
 1. **The text enlargement:** She found the text-enlargement to come quite naturally and found it nice to see where specifically she had her cursor; this was important to her. She found that it added a meaningful addition.
