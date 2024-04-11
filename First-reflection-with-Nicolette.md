@@ -26,6 +26,10 @@ On our laptops, we had to install the driver software for her Wacom Intuos table
 2. I observed that she has buttons on her tablet, from experience with tablets myself I know that these can be mapped to encompass features such as pasting and copying.. as well as scrolling, I believe.
 3. A re-iteration of what I found during the enlargement test; she finds it important to know where her cursor is. This also ties into the fact she has her cursor bigger on the screen.
 
+### Answers to my questions
+- **Can she hover using her Wacom tablet?** I found out quickly that she indeed can, she essentially only clicks by pressing her stylus to the tablet. This is what is registered as a click. Hovering over the tablet with the stylus is what allows her to move the cursor, and thus enables her to hover.
+- **Is the text enlargement feature nice, and if it is, would you still like the text to be bigger?** She did say that she liked the text enlargement. It made it easier for her to see what specifically she was selecting. 
+
 ### Ideas resulting from this
 - Other students highlighted the text when it was selected. I could do something like this, too, to make it all a bit clearer for her where she is in the process.
 - Add text that signify what she has copied..? Maybe 'Currently copies: [range of words]'. Or, 'You copied your text successfully!' etc. etc.
