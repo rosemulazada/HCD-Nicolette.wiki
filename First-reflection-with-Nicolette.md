@@ -1,4 +1,4 @@
-In my repo, you can find folders containing the prototypes for each week. Here is the [folder for week 1](https://github.com/rosemulazada/HCD-Nicolette/tree/main/prototype-week-1) and here is the [link to the live site](https://hcd-nicolette.vercel.app/prototype-week-1/prototype-week-1.html) if you don't feel like bothering with that.
+In my repo, you can find folders containing the prototypes for each week. Here is the [folder for week 1](https://github.com/rosemulazada/HCD-Nicolette/tree/main/prototype-week-1) and here is the [link to the live site](https://hcd-nicolette.vercel.app/prototype-week-1/prototype-week-1.html) if you don't feel like bothering with that. _Note that it only really works on the first paragraph._
 
 ## The what and how
 
