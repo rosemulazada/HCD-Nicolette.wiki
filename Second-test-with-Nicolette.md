@@ -14,6 +14,7 @@ In my repo, you can find folders containing the prototypes for each week. Here i
 - How does she feel about the share button? Is this a feature she would like to see expanded upon?
 - Does she like this for Twitter?
 - What other applications does she frequently use for which she would like me to create this functionality?
+- A feature I did not quite get around to getting to work, was to apply the marked style to all selected words. Can she understand where she is in the process as it is right now?
 
 
 ### How did we conduct this test?
@@ -23,7 +24,7 @@ On our laptops, we had to install the driver software for her Wacom Intuos table
 TBA.
 
 ### Answers to my questions
-- TBA.
+- **A feature I did not quite get around to getting to work, was to apply the marked style to all selected words. Can she understand where she is in the process as it is right now?** She didn't say anything about my work, but she did remark a handful of times that there was not enough feedback. Even though this was because they had absolutely no initial marking on click or hover or anything of the sort, I think it would be beneficial to attempt to achieve my idea as well for clarity's sake.
 
 ### Other findings
 - TBA.
