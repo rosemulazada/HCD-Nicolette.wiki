@@ -4,10 +4,15 @@ In my repo, you can find folders containing the prototypes for each week. Here i
 - TBA.
 
 ### In this prototype, I had the following functionality, briefly summarised;
-- TBA.
+- On hover, a word gets bigger and gets a 'marked' style.
+- You can select a sentence by clicking on two words. 
+- If you then press on the 'copy' button, it will copy your text to the clipboard.
+- If you then press on the 'paste' button, it will paste your text to the textarea on the right. You can edit this to your desire, Nicolette could for example do this using her Dragon speech software.
+- If you press the 'tweet' button, your copied text will automatically open Twitter in a post. All you have to do then is hit 'post.'
 
 ### Questions
 - How does she feel about the share button? Is this a feature she would like to see expanded upon?
+- What other applications does she frequently use for which she would like me to create a functionality?
 
 
 ### How did we conduct this test?
@@ -23,6 +28,6 @@ TBA.
 - TBA.
 
 ### Ideas resulting from this
-- i.e. other students
-
-### Nicolette's other request
+- I had an idea to make two buttons; one for scrolling up, one for scrolling down. I did not get around to making this. My classmate, Ferhat, however, did! And this worked excellently for her. I know now that this is a good idea to implement.
+- Classmate Kevin attempted something with drag-and-drop functionality. Nicolette was instructed to click something, then she could move her cursor and drop the element to drop it and swap the two. I don't know if he had it so that when you click an element, it keeps holding onto it, meaning that you don't have to keep holding 'click' down, but that would be very nice. However, is simply requiring two clicks (one on the element you want to move, and the element it should swap with), not more practical?
+- Sena Nur had a heading and paragraph on each page. If you press her 'down' button, it goes to the next 'page' with seemingly a scroll-snap?This is a nice way to display the scroll. I'm not sure it's a good example of how real websites work however, but it's certainly worth taking inspiration from.
