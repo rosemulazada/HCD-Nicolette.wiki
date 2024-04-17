@@ -12,7 +12,7 @@ In my repo, you can find folders containing the prototypes for each week. Here i
 
 ### Questions
 - How does she feel about the share button? Is this a feature she would like to see expanded upon?
-- What other applications does she frequently use for which she would like me to create a functionality?
+- What other applications does she frequently use for which she would like me to create this functionality?
 
 
 ### How did we conduct this test?
