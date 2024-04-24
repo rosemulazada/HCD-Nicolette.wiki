@@ -11,7 +11,7 @@
 ***
 
 - [Testing the second version](https://github.com/rosemulazada/HCD-Nicolette/wiki/Second-test-with-Nicolette)
-- [The last iteration](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-last-test)
+- [The last test](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-last-test)
 
 
 
