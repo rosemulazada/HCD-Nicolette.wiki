@@ -6,4 +6,6 @@ I ended up also adding a 'copy all' button - something that had completely slipp
 
 I made sure each button gave feedback as well, by changing the textContent of the buttons accordingly to what you clicked. Also, I finally added that scroll up/down button that I had been wanting to add.
 
+As for the final thing, I moved the buttons around to spots that were more logical and allows her to make the distinction of 'copying/pasting happens on the left' and 'sharing happen on the right'. This will help her learn a kind of procedure if she were to hypothetically use my prototype for the long-term.
+
 Now I can finally feel like I'm (mostly, save for the mobile version although that is not what we were designing for) done!
