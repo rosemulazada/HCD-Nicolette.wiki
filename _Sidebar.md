@@ -14,7 +14,7 @@
 - [The last test](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-last-test)
 
 ***
-- [The final version!](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-final-version)
+- [The final version!](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-final-version!)
 
 
 
