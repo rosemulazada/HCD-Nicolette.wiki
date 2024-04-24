@@ -19,7 +19,9 @@ In my repo, you can find folders containing the prototypes for each week. Here i
 On our laptops, we had to install the driver software for her Wacom Intuos tablet to make it work. This didn't take long and it seemed to work first try! Which was nice. She did not bring her own laptop so we opened our sites on a localhost/our own deployment.
 
 ## The results
-TBA.
+She was very impressed by the addition of the marked style, but mostly what worked for her was the share button! She expressed a lot of concerns about desiring to share texts about geology with her grandson. I set out to make this possible, and though this is of course only an example because she wouldn't be sharing on Twitter with her grandson, I'm glad to see her so enthusiastic.
+
+I used Twitter because it was the simplest to achieve for the sake of the prototype and I knew she used it. But I want to expand this.
 
 ### Answers to my questions
 - She loved the share feature! She frequents Twitter, so for her, this was an amazing way to share content easily off the web. However she did express, when I asked, that she would like it for WhatsApp so she can finally share content from the web about ex. geology with her grandson.
