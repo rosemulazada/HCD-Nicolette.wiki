@@ -2,7 +2,7 @@
 
 ## The first intake with Nicolette
 - Intake
-- [The first version]()
+- [The first version](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-first-iteration)
 
 
 ## Usability tests and iterations
