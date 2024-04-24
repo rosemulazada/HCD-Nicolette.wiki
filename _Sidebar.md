@@ -6,10 +6,12 @@
 
 
 ## Usability tests and iterations
-- [First test with Nicolette](https://github.com/rosemulazada/HCD-Nicolette/wiki/First-test-with-Nicolette)
-- [Second test with Nicolette](https://github.com/rosemulazada/HCD-Nicolette/wiki/Second-test-with-Nicolette)
+- [Testing the first version](https://github.com/rosemulazada/HCD-Nicolette/wiki/First-test-with-Nicolette)
+- [The second iteration](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-second-iteration)
 
-## Iterations
+- [Testing the second version](https://github.com/rosemulazada/HCD-Nicolette/wiki/Second-test-with-Nicolette)
+- [The last iteration()
 
-- [The second iteration (following the second test)](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-second-iteration)
-- [The last iteration (following the third test)
+
+
+
