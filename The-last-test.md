@@ -8,6 +8,7 @@ In my repo, you can find folders containing the prototypes for each week. Here i
 - When you paste a text twice, it gets added under the previous pasted text instead of replacing it, allowing her to select more than one sentence from for example different paragraphs if my prototype would have those.
 - I added a WebShare option for her on mobile, if I were to expand this further to mobile which I'd love to do, so she can share the text on WhatsApp with her grandson. I did not think it was worth it to make this functional for mobile as she does not use WhatsApp Desktop, and she uses Edge instead of Safari - so all it needed to do was work on mobile.
 - When you share something be it with Twitter or WebShare/WhatsApp, it will always take the current value of the textarea, meaning it's always up to date - even if she were to edit the text herself using her Dragon speech software.
+- When you hover over text, the cursor turns into a 'copy' cursor. This also should help to show her the difference in state.
 
 ### Questions
 - Does the marked style for indication of where you are actually help her? Does she like this over what I had the last time? 
