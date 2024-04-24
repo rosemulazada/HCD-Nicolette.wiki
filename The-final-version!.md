@@ -8,4 +8,6 @@ I made sure each button gave feedback as well, by changing the textContent of th
 
 As for the final thing, I moved the buttons around to spots that were more logical and allows her to make the distinction of 'copying/pasting happens on the left' and 'sharing happen on the right'. This will help her learn a kind of procedure if she were to hypothetically use my prototype for the long-term.
 
+Also.. the text enlargement is unfortunately not flawless.. if you select a word at the edge of the container it glitches out, meaning it can't really be selected. Which is unfortunate, but by the time I noticed it was the end of the second week and I have not been able to find a solution.. Thankfully Nicolette herself didn't run into this problem while testing.
+
 Now I can finally feel like I'm (mostly, save for the mobile version although that is not what we were designing for) done!
