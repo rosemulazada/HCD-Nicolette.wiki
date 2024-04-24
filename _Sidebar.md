@@ -15,7 +15,7 @@
 
 ***
 - [The final version!](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-final-version!)
-- [How did I use the four principles?]()
+- [How did I use the four principles of exclusive design?](https://github.com/rosemulazada/HCD-Nicolette/wiki/How-did-I-use-the-four-principles-of-exclusive-design%3F)
 
 
 
