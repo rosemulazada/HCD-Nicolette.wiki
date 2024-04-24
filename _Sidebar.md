@@ -1,7 +1,7 @@
 # Index
 
 ## The first intake with Nicolette
-- Intake
+- [The first chat!](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-first-talk-with-Nicolette-Besemer)
 - [The first version](https://github.com/rosemulazada/HCD-Nicolette/wiki/The-first-iteration)
 
 
