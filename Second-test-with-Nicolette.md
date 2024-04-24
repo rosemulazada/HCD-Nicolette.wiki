@@ -1,7 +1,5 @@
 In my repo, you can find folders containing the prototypes for each week. Here is the [folder for week 2](https://github.com/rosemulazada/HCD-Nicolette/tree/main/prototype-week-2) and here is the [link to the live site](https://hcd-nicolette.vercel.app/prototype-week-2/prototype-week-2.html) if you don't feel like bothering with that. _Note that it only really works on the paragraph._
 
-## The what and how
-- TBA.
 
 ### In this prototype, I had the following functionality, briefly summarised;
 - On hover, a word gets bigger and gets a 'marked' style.
@@ -24,10 +22,13 @@ On our laptops, we had to install the driver software for her Wacom Intuos table
 TBA.
 
 ### Answers to my questions
+- She loved the share feature! She frequents Twitter, so for her, this was an amazing way to share content easily off the web. However she did express, when I asked, that she would like it for WhatsApp so she can finally share content from the web about ex. geology with her grandson.
 - **A feature I did not quite get around to getting to work, was to apply the marked style to all selected words. Can she understand where she is in the process as it is right now?** She didn't say anything about my work, but she did remark a handful of times that there was not enough feedback. Even though this was because they had absolutely no initial marking on click or hover or anything of the sort, I think it would be beneficial to attempt to achieve my idea as well for clarity's sake.
 
+
 ### Other findings
-- TBA.
+- Others had a lot more feedback than I did. 'Copy' becomes 'copied', 'paste' becomes 'pasted', etc. I found this would help her a lot.
+- I thought maybe other visual cues would be nice - how about little icons for each button?
 
 ### Ideas resulting from this
 - I had an idea to make two buttons; one for scrolling up, one for scrolling down. I did not get around to making this. My classmate, Ferhat, however, did! And this worked excellently for her. I know now that this is a good idea to implement.
